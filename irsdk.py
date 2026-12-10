@@ -783,7 +783,7 @@ class IBT:
     def get(self, index, key):
         if not self._header:
             return None
-        if 0 > index >= self._disk_header.session_record_count:
+        if not 0 <= index < self._disk_header.session_record_count:
             return None
         if key in self._var_headers_dict:
             var_header = self._var_headers_dict[key]
