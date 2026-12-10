@@ -168,7 +168,11 @@ OkToReloadTextures                True if it is ok to reload car textures at thi
 OnPitRoad                         Is the player car on pit road between the cones,
 P2P_Count                         Push2Pass count of usage (or remaining in Race) on your car,
 P2P_Status                        Push2Pass active or not on your car,
+PaceFormUp                        Pacing form up,
+PaceMaintainSpeed                 Pacing maintain speed,
 PaceMode                          Are we pacing or not, irsdk_PaceMode
+PaceSpeedSlowDown                 Pacing speed slow down,
+PaceStartZoneEnabled              Pacing with start zone enabled,
 Pitch                             Pitch orientation, rad
 PitchRate                         Pitch rate, rad/s
 PitchRate_ST                      Pitch rate at 360 Hz, rad/s
